@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="Directory.Build.props" />
+  </Folder>
+  <Folder Name="/Solution Items/PackageData/">
+    <File Path="PackageData\icon.png" />
+    <File Path="PackageData\README.md" />
+  </Folder>
+  <Project Path="v2025-12-22\v2025-12-22.csproj" />
+</Solution>

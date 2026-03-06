@@ -1,0 +1,29 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net35</TargetFramework>
+    <OutputPath>$(SolutionDir)/Output</OutputPath>
+    <IsPackable>true</IsPackable>
+    <IncludeBuildOutput>false</IncludeBuildOutput>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <PackageId>KatamariDamacyReroll.GameLibs</PackageId>
+    <Title>Katamari Damacy REROLL Game Libraries</Title>
+    <PackageDescription>Publicized UnityEngine assemblies and publicized+stripped game assemblies of the game Katamari Damacy REROLL for use in compiling mods for the game.</PackageDescription>
+    <Authors>The0x539</Authors>
+    <Company>The0x539</Company>
+    <Product>KatamariDamacyReroll.GameLibs</Product>
+    <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+    <PackageIcon>icon.png</PackageIcon>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <NoWarn>NU5131</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="$(SolutionDir)/UnityEngine/*.dll" Pack="true" PackagePath="ref/net35" Visible="false" />
+    <Content Include="$(SolutionDir)/ThirdParty/*.dll" Pack="true" PackagePath="ref/net35" />
+    <Content Include="Assembly-CSharp.dll" Pack="true" PackagePath="ref/net35" />
+    <Content Include="Assembly-CSharp-firstpass.dll" Pack="true" PackagePath="ref/net35" />
+
+    <None Include="$(SolutionDir)/PackageData/icon.png" Pack="true" PackagePath="/" />
+    <None Include="$(SolutionDir)/PackageData/README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+</Project>
